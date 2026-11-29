@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kleiton Bernardino — Quantum Software &amp; Systems Engineering</title>
+  <style>
+    :root { --bg: #0b1120; --card: #111827; --border: #1f2937; --text: #e5e7eb; --muted: #9ca3af; --accent: #38bdf8; --ok: #34d399; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+    .wrap { max-width: 920px; margin: 0 auto; padding: 36px 20px 64px; }
+    header { border-bottom: 1px solid var(--border); padding-bottom: 24px; margin-bottom: 28px; }
+    h1 { margin: 0 0 8px; font-size: clamp(1.6rem, 3vw, 2.2rem); }
+    .sub { color: var(--muted); margin: 0 0 14px; font-size: 1.05rem; }
+    .links a { color: var(--accent); text-decoration: none; margin-right: 18px; font-weight: 500; }
+    .links a:hover { text-decoration: underline; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; margin: 20px 0 32px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 20px; }
+    .card h2 { margin: 0 0 10px; font-size: 1.15rem; color: #fff; }
+    .metric { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; color: var(--ok); font-size: 0.92rem; }
+    ul { padding-left: 18px; margin: 8px 0; }
+    footer { border-top: 1px solid var(--border); padding-top: 18px; color: var(--muted); font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Kleiton Bernardino</h1>
+      <p class="sub">Quantum Software &amp; Distributed Systems Engineer — QEC Pre-Flight Verification, Compiler Tooling &amp; Deterministic Backends</p>
+      <div class="links">
+        <a href="https://github.com/kleitonbernardino-lab">GitHub</a>
+        <a href="https://github.com/kleitonbernardino-lab/qiskit-neat-fold">qiskit-neat-fold</a>
+        <a href="https://qiskit-neat-fold.vercel.app">Live QEC Calculator</a>
+      </div>
+    </header>
+
+    <section class="card">
+      <h2>Featured Project: qiskit-neat-fold (v0.2.0)</h2>
+      <p>Zero-QPU-cost Clifford pre-flight screening, topological RZZ angle folding, and stabilizer syndrome readout-conflict guard for QEC experiment pipelines.</p>
+      <p class="metric">IBM Heron r2 (ibm_kingston, 156q) · Job dc5o8c6q4uuc73aajg9g · 1,024 shots/PUB</p>
+      <ul>
+        <li><strong>Valid 2-round Z-stabilizer (Pre-flight PASS in 6.63 ms):</strong> 98.14% quiet syndrome (1,005/1,024), 99.51% data survival.</li>
+        <li><strong>Corrupted reset/basis circuit (Pre-flight BLOCKED in 2.34 ms):</strong> collapsed to 46.09% quiet syndrome (52.93% defect rate) on hardware.</li>
+      </ul>
+      <div class="links">
+        <a href="https://github.com/kleitonbernardino-lab/qiskit-neat-fold/blob/main/PROVA_FISICA_QPU_HERON_R2.md">Hardware Verification Receipt</a>
+        <a href="https://github.com/kleitonbernardino-lab/qiskit-neat-fold/raw/main/docs/video/qiskit_neat_fold_pitch_2min.mp4">2-Min Technical Pitch (MP4)</a>
+      </div>
+    </section>
+
+    <div class="grid">
+      <div class="card">
+        <h2>Quantum &amp; Scientific Computing</h2>
+        <p>Python, Qiskit Runtime V2, Stim stabilizer simulation, Clifford noise-budget estimation, and hardware-aware transpilation.</p>
+      </div>
+      <div class="card">
+        <h2>Systems &amp; Protocol Engineering</h2>
+        <p>Rust (Soroban), Go, TypeScript, C++17. Bounded API pagination, LRU rate limiting, idempotent state machines, and regression test suites.</p>
+      </div>
+    </div>
+
+    <footer>
+      Remote / Brazil · Open-source engineering &amp; quantum verification tooling.
+    </footer>
+  </div>
+</body>
+</html>
