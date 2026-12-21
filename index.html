@@ -4,15 +4,14 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Kleiton Bernardino — Quantum Software &amp; Systems Engineering</title>
-<meta name="description" content="Kleiton Bernardino — quantum software and distributed systems engineer: QEC pre-flight verification, NVIDIA CUDA-Q Pulse, robotics, protocol tooling." />
-<meta property="og:title" content="Kleiton Bernardino — Quantum Software &amp; Systems Engineering" />
-<meta property="og:description" content="Kleiton Bernardino — quantum software and distributed systems engineer: QEC pre-flight verification, NVIDIA CUDA-Q Pulse, robotics, protocol tooling." />
-<meta property="og:type" content="website" />
-<meta property="og:url" content="https://kleitonbernardino-lab.github.io/" />
-<meta name="theme-color" content="#0b1120" />
-<link rel="canonical" href="https://kleitonbernardino-lab.github.io/" />
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230b1120'/%3E%3Ctext x='32' y='44' font-family='monospace' font-size='36' fill='%2338bdf8' text-anchor='middle'%3EK%3C/text%3E%3C/svg%3E" />
-
+  <meta name="description" content="Kleiton Bernardino — quantum software, robotics, C++17, post-quantum cryptography and distributed systems engineer: NVIDIA CUDA-Q Pulse, Qiskit Heron r2 receipts, formal control, protocol forensics." />
+  <meta property="og:title" content="Kleiton Bernardino — Quantum Software &amp; Systems Engineering" />
+  <meta property="og:description" content="Kleiton Bernardino — quantum software, robotics, C++17, post-quantum cryptography and distributed systems engineer: NVIDIA CUDA-Q Pulse, Qiskit Heron r2 receipts, formal control, protocol forensics." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://kleitonbernardino-lab.github.io/" />
+  <meta name="theme-color" content="#0b1120" />
+  <link rel="canonical" href="https://kleitonbernardino-lab.github.io/" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230b1120'/%3E%3Ctext x='32' y='44' font-family='monospace' font-size='36' fill='%2338bdf8' text-anchor='middle'%3EK%3C/text%3E%3C/svg%3E" />
   <style>
     :root { --bg: #0b1120; --card: #111827; --border: #1f2937; --text: #e5e7eb; --muted: #9ca3af; --accent: #38bdf8; --ok: #34d399; }
     * { box-sizing: border-box; }
@@ -27,89 +26,96 @@
     .card { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 20px; }
     .card h2 { margin: 0 0 10px; font-size: 1.15rem; color: #fff; }
     .metric { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; color: var(--ok); font-size: 0.92rem; }
+    button[data-filter] { background: var(--card); color: var(--text); border: 1px solid var(--border); border-radius: 6px; padding: 6px 12px; margin-right: 6px; cursor: pointer; }
+    button[data-filter][aria-pressed="true"] { border-color: var(--accent); color: var(--accent); }
     ul { padding-left: 18px; margin: 8px 0; }
     footer { border-top: 1px solid var(--border); padding-top: 18px; color: var(--muted); font-size: 0.9rem; }
+    footer a { color: var(--accent); text-decoration: none; }
   </style>
 </head>
 <body>
   <div class="wrap">
     <header>
       <h1>Kleiton Bernardino</h1>
-      <p class="sub">Quantum Software &amp; Distributed Systems Engineer — QEC Pre-Flight Verification, Compiler Tooling &amp; Deterministic Backends</p>
+      <p class="sub">Quantum Software, Robotics &amp; Systems Engineer — Co-Founder &amp; Chief Systems Architect at GenesiX S.A.</p>
       <div class="links">
-<a href="/languages.html">Code by language</a>
+        <a href="/languages.html">Code by language</a>
         <a href="https://github.com/kleitonbernardino-lab">GitHub</a>
-        <a href="https://github.com/kleitonbernardino-lab/qiskit-neat-fold">qiskit-neat-fold</a>
-        <a href="https://qiskit-neat-fold.vercel.app">Live QEC Calculator</a>
+        <a href="https://genesixsa.com.br">GenesiX S.A.</a>
+        <a href="mailto:kleiton@genesixsa.com.br">kleiton@genesixsa.com.br</a>
       </div>
     </header>
     <nav aria-label="Filter proof by sector" style="margin:0 0 20px">
       <button type="button" data-filter="all" aria-pressed="true">All proof</button>
       <button type="button" data-filter="quantum" aria-pressed="false">Quantum</button>
       <button type="button" data-filter="robotics" aria-pressed="false">Robotics</button>
-      <button type="button" data-filter="systems" aria-pressed="false">Systems</button>
+      <button type="button" data-filter="systems" aria-pressed="false">Systems &amp; Security</button>
       <a href="/languages.html" style="margin-left:12px;color:var(--accent)">Code by language, with receipts →</a>
     </nav>
 
     <section class="card" data-sector="quantum">
       <h2>Featured Project: qiskit-neat-fold (v0.2.0)</h2>
-      <p>Zero-QPU-cost Clifford pre-flight screening, topological RZZ angle folding, and stabilizer syndrome readout-conflict guard for QEC experiment pipelines.</p>
+      <p>Zero-RU Clifford pre-flight screening, topological RZZ angle folding, static stabilizer syndrome determinism verification, and runtime mitigation conflict checks (`38/38` strict `-W error` tests across Python 3.10–3.12).</p>
       <p class="metric">IBM Heron r2 (ibm_kingston, 156q) · Job dc5o8c6q4uuc73aajg9g · 1,024 shots/PUB</p>
       <ul>
-        <li><strong>Valid 2-round Z-stabilizer (Pre-flight PASS in 6.63 ms):</strong> 98.14% quiet syndrome (1,005/1,024), 99.51% data survival.</li>
-        <li><strong>Corrupted reset/basis circuit (Pre-flight BLOCKED in 2.34 ms):</strong> collapsed to 46.09% quiet syndrome (52.93% defect rate) on hardware.</li>
+        <li><strong>Valid 2-round Z-stabilizer (Pre-flight PASS at 0.0 RU):</strong> 98.14% quiet syndrome (1,005/1,024), 98.83% joint two-qubit data survival (1,012/1,024).</li>
+        <li><strong>Corrupted reset/basis circuit (Pre-flight BLOCKED: NON_DETERMINISTIC_DETECTOR):</strong> collapsed to 46.09% quiet syndrome (53.91% non-quiet syndrome defect rate, 552/1,024) on hardware.</li>
       </ul>
       <div class="links">
+        <a href="https://github.com/kleitonbernardino-lab/qiskit-neat-fold">Repository</a>
         <a href="https://github.com/kleitonbernardino-lab/qiskit-neat-fold/blob/main/PROVA_FISICA_QPU_HERON_R2.md">Hardware Verification Receipt</a>
-        <a href="https://github.com/kleitonbernardino-lab/qiskit-neat-fold/raw/main/docs/video/qiskit_neat_fold_pitch_2min.mp4">2-Min Technical Pitch (MP4)</a>
+        <a href="https://qiskit-neat-fold.vercel.app">Live QEC Calculator</a>
       </div>
     </section>
+
     <section class="card" data-sector="quantum" style="margin-top: 20px;">
       <h2>Verified Upstream Contributions: NVIDIA/cudaq-pulse</h2>
-      <p>Four merged pull requests in NVIDIA&rsquo;s MLIR-compiled pulse-level quantum control SDK (<code>Python</code> / <code>Sphinx</code>):</p>
+      <p>Four merged pull requests and three maintainer-verified Bronze &amp; Silver calibration challenges in NVIDIA&rsquo;s pulse-level quantum control SDK:</p>
       <ul>
         <li><strong><a href="https://github.com/NVIDIA/cudaq-pulse/pull/438">PR #438</a> (Merged):</strong> Validate readout efficiency and assignment error bounds (<code>[0, 1]</code>) at system build time.</li>
-        <li><strong><a href="https://github.com/NVIDIA/cudaq-pulse/pull/439">PR #439</a> (Merged):</strong> Single-pass finiteness checks for readout frequency, dispersive shift, and linewidth without hot-path overhead.</li>
-        <li><strong><a href="https://github.com/NVIDIA/cudaq-pulse/pull/445">PR #445</a> (Merged):</strong> Technical glossary aligned with guide/code definitions and Sphinx search-ranking safeguards.</li>
-        <li><strong><a href="https://github.com/NVIDIA/cudaq-pulse/pull/1101">PR #1101</a> (Merged):</strong> Pulse-level validation work in the CUDA-Q Pulse SDK.</li>
+        <li><strong><a href="https://github.com/NVIDIA/cudaq-pulse/pull/439">PR #439</a> (Merged):</strong> Single-pass finiteness checks for readout frequency, dispersive shift, and linewidth.</li>
+        <li><strong><a href="https://github.com/NVIDIA/cudaq-pulse/pull/445">PR #445</a> (Merged):</strong> Technical glossary aligned with guide/code definitions and Sphinx search safeguards.</li>
+        <li><strong><a href="https://github.com/NVIDIA/cudaq-pulse/pull/1101">PR #1101</a> (Merged):</strong> System-file validation for couplings, residual ZZ entries, controllers, and drive/readout properties.</li>
+        <li><strong>Verified Challenges (Bronze &amp; Silver):</strong> <a href="https://github.com/NVIDIA/cudaq-pulse/issues/185">#185</a> · <a href="https://github.com/NVIDIA/cudaq-pulse/issues/186">#186</a> · <a href="https://github.com/NVIDIA/cudaq-pulse/issues/187">#187</a> (listed via <a href="https://github.com/NVIDIA/cudaq-pulse/pull/1143">PR #1143</a>).</li>
       </ul>
     </section>
 
     <section class="card" data-sector="robotics" style="margin-top: 20px;">
       <h2>Robotics, Differentiable Physics &amp; Formal Control</h2>
-      <p>High-reliability control barrier functions, analytical contact Jacobians, and teleoperation dataset distillation:</p>
+      <p>Analytical contact Jacobians, Control Barrier Functions, and teleoperation dataset distillation — all with Python 3.10–3.12 CI and recognized SPDX licenses:</p>
       <ul>
-        <li><strong><a href="https://github.com/kleitonbernardino-lab/mujoco-capsule-box-derivative">mujoco-capsule-box-derivative</a>:</strong> Exact analytical contact derivatives &amp; Jacobians for DeepMind MuJoCo (2.8x speedup over finite differencing).</li>
-        <li><strong><a href="https://github.com/kleitonbernardino-lab/mink-oscbf">mink-oscbf</a>:</strong> Operational Space Control Barrier Functions for differential IK in mink at &gt; 450 Hz.</li>
-        <li><strong><a href="https://github.com/kleitonbernardino-lab/drake-formal-cbf">drake-formal-cbf</a>:</strong> Formal Sum-of-Squares (SOS) safety verification for Control Barrier Functions in MIT Drake.</li>
-        <li><strong><a href="https://github.com/kleitonbernardino-lab/lerobot-keyframe-distillation">lerobot-keyframe-distillation</a>:</strong> Contact-preserving keyframe distillation for Hugging Face LeRobot teleop datasets (78.4% footprint reduction).</li>
+        <li><strong><a href="https://github.com/kleitonbernardino-lab/mujoco-capsule-box-derivative">mujoco-capsule-box-derivative</a>:</strong> Analytical Jacobian and exact <em>C</em><sup>1</sup> odd-symmetric mollified capsule-box contact normal derivatives for MuJoCo (~1.9x faster than geometry-only 6-point centered FD, &lt;10<sup>&minus;6</sup> parity).</li>
+        <li><strong><a href="https://github.com/kleitonbernardino-lab/mink-oscbf">mink-oscbf</a>:</strong> Operational Space Control Barrier Functions with closed-form 6-DOF Jacobian and fail-closed QP inequalities for <code>mink</code> (&gt;500 Hz).</li>
+        <li><strong><a href="https://github.com/kleitonbernardino-lab/drake-formal-cbf">drake-formal-cbf</a>:</strong> Prescribed-stability backward Differential Riccati Equation (DRE) Lyapunov contraction and High-Order CBF trajectory certificate exporter for Drake workflows.</li>
+        <li><strong><a href="https://github.com/kleitonbernardino-lab/lerobot-keyframe-distillation">lerobot-keyframe-distillation</a>:</strong> Vectorized keyframe distillation (including stationary discrete apexes) and contact-stall grasp verification for LeRobot datasets.</li>
       </ul>
     </section>
 
     <section class="card" data-sector="systems" style="margin-top: 20px;">
-      <h2>Polyglot Systems, Protocol Forensics &amp; MCP AI Agents</h2>
-      <p>Deterministic token forensics, verifiable cryptographic receipts, and cross-runtime verification:</p>
+      <h2>C++17 Systems, Hybrid Post-Quantum Security &amp; Protocol Forensics</h2>
+      <p>Standalone verifiable implementations with strict compiler/runtime CI and measured benchmarks:</p>
       <ul>
-        <li><strong><a href="https://github.com/kleitonbernardino-lab/soltail-guard">soltail-guard</a>:</strong> Deterministic Solana token forensics, RFC 8785 JCS + Ed25519 receipts, and cross-runtime verification (Python + Go + TypeScript). <a href="https://soltail-guard.vercel.app">Live App</a></li>
-        <li><strong><a href="https://github.com/kleitonbernardino-lab/xe">xe</a></strong> <em>(fork / contribution)</em><strong>:</strong> Decentralized compute and networking protocol engineering in Go (bounded pagination, LRU rate limiting).</li>
-        <li><strong><a href="https://github.com/kleitonbernardino-lab/aidline-contracts">aidline-contracts</a></strong> <em>(fork / contribution, archived)</em><strong>:</strong> Milestone-based escrow smart contracts on Stellar/Soroban (Rust <code>no_std</code>).</li>
+        <li><strong><a href="https://github.com/kleitonbernardino-lab/soltail-guard">soltail-guard</a> (v2.1.0):</strong> Deterministic Solana SPL &amp; Token-2022 forensics, RFC 8785 JCS + Ed25519 receipts, and cross-runtime verification in Python, Go, and TypeScript. <a href="https://soltail-guard.vercel.app">Live App</a></li>
+        <li><strong><a href="https://github.com/kleitonbernardino-lab/cpp17-simhash-ringbuf">cpp17-simhash-ringbuf</a> (C++17):</strong> Zero-dependency lock-free SPSC ring buffer (336.02 Mops/s) and deterministic 64-bit SimHash near-duplicate window filter, verified with <code>g++</code> and <code>clang++</code> <code>-Werror</code> CI.</li>
+        <li><strong><a href="https://github.com/kleitonbernardino-lab/pqc-hybrid-kem-handshake">pqc-hybrid-kem-handshake</a> (TypeScript / Node 22):</strong> Educational reference demonstration of a fail-closed <code>X25519 + ML-KEM-768</code> (NIST FIPS 203) hybrid post-quantum KEM handshake with transcript-bound HKDF-SHA256 combiner and KAT/tamper tests.</li>
+        <li><strong><a href="https://github.com/kleitonbernardino-lab/xe">xe</a></strong> <em>(fork / contribution)</em><strong>:</strong> Layer-1 compute and networking protocol contributions in Go.</li>
+        <li><strong><a href="https://github.com/kleitonbernardino-lab/aidline-contracts">aidline-contracts</a></strong> <em>(fork / contribution, archived)</em><strong>:</strong> Milestone escrow smart contracts on Soroban (Rust).</li>
       </ul>
     </section>
-
 
     <div class="grid">
       <div class="card" data-sector="quantum">
         <h2>Quantum &amp; Scientific Computing</h2>
-        <p>Python, Qiskit Runtime V2, Stim stabilizer simulation, Clifford noise-budget estimation, and hardware-aware transpilation.</p>
+        <p>CUDA-Q Pulse, Qiskit Runtime V2, stabilizer tableau verification, Clifford attenuation pre-flight, and pulse-to-QEC leakage analysis.</p>
       </div>
       <div class="card" data-sector="systems">
-        <h2>Systems &amp; Protocol Engineering</h2>
-        <p>Rust (Soroban), Go, TypeScript, C++17. Bounded API pagination, LRU rate limiting, idempotent state machines, and regression test suites.</p>
+        <h2>Consulting &amp; Direct Contact</h2>
+        <p>Remote worldwide (UTC-3) via <a href="https://genesixsa.com.br">GenesiX S.A.</a> — B2B consulting, fixed-scope engineering deliverables, and technical audits. Scope-based quote upon technical brief: <a href="mailto:kleiton@genesixsa.com.br">kleiton@genesixsa.com.br</a>.</p>
       </div>
     </div>
 
     <footer>
-      Remote / Brazil · Open-source engineering &amp; quantum verification tooling.
+      Paulista, PE, Brazil (UTC-3) · <a href="https://genesixsa.com.br">GenesiX S.A.</a> · <a href="mailto:kleiton@genesixsa.com.br">kleiton@genesixsa.com.br</a> · <a href="/languages.html">Public code by language</a>
     </footer>
   </div>
   <script>
