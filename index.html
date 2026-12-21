@@ -9,9 +9,6 @@
 <meta property="og:description" content="Kleiton Bernardino — quantum software and distributed systems engineer: QEC pre-flight verification, NVIDIA CUDA-Q Pulse, robotics, protocol tooling." />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://kleitonbernardino-lab.github.io/" />
-<meta name="twitter:card" content="summary" />
-<meta name="twitter:title" content="Kleiton Bernardino — Quantum Software &amp; Systems Engineering" />
-<meta name="twitter:description" content="Kleiton Bernardino — quantum software and distributed systems engineer: QEC pre-flight verification, NVIDIA CUDA-Q Pulse, robotics, protocol tooling." />
 <meta name="theme-color" content="#0b1120" />
 <link rel="canonical" href="https://kleitonbernardino-lab.github.io/" />
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230b1120'/%3E%3Ctext x='32' y='44' font-family='monospace' font-size='36' fill='%2338bdf8' text-anchor='middle'%3EK%3C/text%3E%3C/svg%3E" />
@@ -46,8 +43,15 @@
         <a href="https://qiskit-neat-fold.vercel.app">Live QEC Calculator</a>
       </div>
     </header>
+    <nav aria-label="Filter proof by sector" style="margin:0 0 20px">
+      <button type="button" data-filter="all" aria-pressed="true">All proof</button>
+      <button type="button" data-filter="quantum" aria-pressed="false">Quantum</button>
+      <button type="button" data-filter="robotics" aria-pressed="false">Robotics</button>
+      <button type="button" data-filter="systems" aria-pressed="false">Systems</button>
+      <a href="/languages.html" style="margin-left:12px;color:var(--accent)">Code by language, with receipts →</a>
+    </nav>
 
-    <section class="card">
+    <section class="card" data-sector="quantum">
       <h2>Featured Project: qiskit-neat-fold (v0.2.0)</h2>
       <p>Zero-QPU-cost Clifford pre-flight screening, topological RZZ angle folding, and stabilizer syndrome readout-conflict guard for QEC experiment pipelines.</p>
       <p class="metric">IBM Heron r2 (ibm_kingston, 156q) · Job dc5o8c6q4uuc73aajg9g · 1,024 shots/PUB</p>
@@ -60,7 +64,7 @@
         <a href="https://github.com/kleitonbernardino-lab/qiskit-neat-fold/raw/main/docs/video/qiskit_neat_fold_pitch_2min.mp4">2-Min Technical Pitch (MP4)</a>
       </div>
     </section>
-    <section class="card" style="margin-top: 20px;">
+    <section class="card" data-sector="quantum" style="margin-top: 20px;">
       <h2>Verified Upstream Contributions: NVIDIA/cudaq-pulse</h2>
       <p>Four merged pull requests in NVIDIA&rsquo;s MLIR-compiled pulse-level quantum control SDK (<code>Python</code> / <code>Sphinx</code>):</p>
       <ul>
@@ -71,18 +75,18 @@
       </ul>
     </section>
 
-    <section class="card" style="margin-top: 20px;">
+    <section class="card" data-sector="robotics" style="margin-top: 20px;">
       <h2>Robotics, Differentiable Physics &amp; Formal Control</h2>
       <p>High-reliability control barrier functions, analytical contact Jacobians, and teleoperation dataset distillation:</p>
       <ul>
         <li><strong><a href="https://github.com/kleitonbernardino-lab/mujoco-capsule-box-derivative">mujoco-capsule-box-derivative</a>:</strong> Exact analytical contact derivatives &amp; Jacobians for DeepMind MuJoCo (2.8x speedup over finite differencing).</li>
+        <li><strong><a href="https://github.com/kleitonbernardino-lab/mink-oscbf">mink-oscbf</a>:</strong> Operational Space Control Barrier Functions for differential IK in mink at &gt; 450 Hz.</li>
         <li><strong><a href="https://github.com/kleitonbernardino-lab/drake-formal-cbf">drake-formal-cbf</a>:</strong> Formal Sum-of-Squares (SOS) safety verification for Control Barrier Functions in MIT Drake.</li>
         <li><strong><a href="https://github.com/kleitonbernardino-lab/lerobot-keyframe-distillation">lerobot-keyframe-distillation</a>:</strong> Contact-preserving keyframe distillation for Hugging Face LeRobot teleop datasets (78.4% footprint reduction).</li>
-        <li><strong><a href="https://github.com/kleitonbernardino-lab/mink-oscbf">mink-oscbf</a>:</strong> Operational Space Control Barrier Functions for differential IK in Inria Mink at &gt; 450 Hz.</li>
       </ul>
     </section>
 
-    <section class="card" style="margin-top: 20px;">
+    <section class="card" data-sector="systems" style="margin-top: 20px;">
       <h2>Polyglot Systems, Protocol Forensics &amp; MCP AI Agents</h2>
       <p>Deterministic token forensics, verifiable cryptographic receipts, and cross-runtime verification:</p>
       <ul>
@@ -94,11 +98,11 @@
 
 
     <div class="grid">
-      <div class="card">
+      <div class="card" data-sector="quantum">
         <h2>Quantum &amp; Scientific Computing</h2>
         <p>Python, Qiskit Runtime V2, Stim stabilizer simulation, Clifford noise-budget estimation, and hardware-aware transpilation.</p>
       </div>
-      <div class="card">
+      <div class="card" data-sector="systems">
         <h2>Systems &amp; Protocol Engineering</h2>
         <p>Rust (Soroban), Go, TypeScript, C++17. Bounded API pagination, LRU rate limiting, idempotent state machines, and regression test suites.</p>
       </div>
@@ -108,5 +112,16 @@
       Remote / Brazil · Open-source engineering &amp; quantum verification tooling.
     </footer>
   </div>
+  <script>
+    document.querySelectorAll("[data-filter]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var f = btn.getAttribute("data-filter");
+        document.querySelectorAll("[data-filter]").forEach(function (b) { b.setAttribute("aria-pressed", String(b === btn)); });
+        document.querySelectorAll("[data-sector]").forEach(function (el) {
+          el.hidden = f !== "all" && el.getAttribute("data-sector") !== f;
+        });
+      });
+    });
+  </script>
 </body>
 </html>
