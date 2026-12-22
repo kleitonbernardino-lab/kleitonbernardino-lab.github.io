@@ -178,10 +178,10 @@
       b.classList.add('selected');
       const x=DATA.find(d=>d.lang===b.dataset.lang);
       const unit = x.total === 1 ? 'line' : 'lines';
-      let h='<h2>'+x.lang+' — '+x.total.toLocaleString()+' '+unit+' ('+x.pct+'%)</h2>';
-      h+='<p class="metric">Own repos: '+x.own.toLocaleString()+' · Merged PRs: +'+x.merged.toLocaleString()+' · Open PRs: +'+x.open.toLocaleString()+' · Closed PRs: +'+x.closed.toLocaleString()+'</p>';
+      let h='<h2>'+x.lang+' — '+x.total.toLocaleString('en-US')+' '+unit+' ('+x.pct+'%)</h2>';
+      h+='<p class="metric">Own repos: '+x.own.toLocaleString('en-US')+' · Merged PRs: +'+x.merged.toLocaleString('en-US')+' · Open PRs: +'+x.open.toLocaleString('en-US')+' · Closed PRs: +'+x.closed.toLocaleString('en-US')+'</p>';
       if(x.own_apps.length) h+='<h3>Own repositories</h3><ul>'+x.own_apps.map(a=>'<li>'+a+'</li>').join('')+'</ul>';
-      if(x.prs.length) h+='<h3>External pull requests</h3><ul>'+x.prs.slice(0,15).map(p=>'<li><a href="'+p.url+'">'+p.repo+'#'+p.pr+'</a> ('+p.cat+', +'+p.add.toLocaleString()+' '+(p.add===1?'line':'lines')+')</li>').join('')+'</ul>';
+      if(x.prs.length) h+='<h3>External pull requests</h3><ul>'+x.prs.slice(0,15).map(p=>'<li><a href="'+p.url+'">'+p.repo+'#'+p.pr+'</a> ('+p.cat+', +'+p.add.toLocaleString('en-US')+' '+(p.add===1?'line':'lines')+')</li>').join('')+'</ul>';
       document.getElementById('detail').innerHTML=h;
     });
   </script>
