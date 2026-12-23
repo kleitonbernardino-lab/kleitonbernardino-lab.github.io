@@ -79,9 +79,13 @@
     </header>
 
     <div class="hero-frame">
-      <img src="/assets/svg/hero-dark.svg" width="1200" height="340" alt="Kleiton Bernardino — GenesiX Systems, Quantum Software, Robotics and Hybrid PQC" />
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="/assets/svg/hero-dark.svg?v=2" />
+        <source media="(prefers-color-scheme: light)" srcset="/assets/svg/hero-light.svg?v=2" />
+        <img src="/assets/svg/hero-dark.svg?v=2" width="1200" height="340" alt="Kleiton Bernardino — GenesiX Systems, Quantum Software, Robotics and Hybrid PQC" />
+      </picture>
     </div>
-    <p class="hero-caption">In the beginning, matter and antimatter met in the dark and annihilated &mdash; leaving one surviving spark in a billion. That lone photon threads the labyrinth, crosses GenesiX, and comes to rest as the living light above the <strong>i</strong> of IAriadne.</p>
+    <p class="hero-caption"><em>In the beginning, matter and antimatter met in the dark and annihilated &mdash; leaving one surviving spark in a billion. That lone photon threads the labyrinth, crosses GenesiX, and comes to rest as the living light above the <strong>i</strong> of IAriadne.</em><br />Simulation legend: deterministic 2px matter (gold) vs. antimatter (cyan) annihilation (baryon asymmetry &eta; &approx; 6&times;10<sup>&minus;10</sup>); the surviving photon traces a 90&deg; Ariadne labyrinth to the diamond vertex &mdash; self-hosted SMIL SVG (zero JS).</p>
 
     <div class="filter-bar">
       <div class="filter-group" role="group" aria-label="Filter proof by sector">
